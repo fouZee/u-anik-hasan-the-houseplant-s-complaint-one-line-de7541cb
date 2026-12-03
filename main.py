@@ -4,17 +4,18 @@ Writes one text message to /output/entry.txt: the line a thirsty
 houseplant sends its owner after a week without water.
 
 The voice is the plant's own, first person, texting the person who
-forgot it. The complaint is built from the plant's side of the
-neglect — the dry week, the leaves, the window it leans toward —
-rather than a plea. A text message, not a poem: one line, no stage
-directions, nothing after it to explain it.
+forgot it. The complaint counts the dry week out loud, holds the
+cat's water fountain up as evidence, folds the plant's own leaves
+into origami, and ends on the deadpan verdict that the plant now
+runs on its owner's good intentions. A text message, not a poem:
+one line, no stage directions, nothing after it to explain it.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "You water me when you remember, talk to the cat more, "
-    "and wonder why my leaves lean toward the window."
+    "Day seven without water: the cat has a fountain, my leaves "
+    "are origami, and I run on your good intentions."
 )
 OUTPUT = Path("/output/entry.txt")
 MAX_WORDS = 20
